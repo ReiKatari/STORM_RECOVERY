@@ -94,7 +94,7 @@ STORM RECOVERY является полностью оригинальной ра
 **Schnelles Rust-Tool zur Wiederherstellung geloeschter Dateien und Ordner inkl. NVMe SSD mit aktivem NTFS TRIM**
 
 - 7-stufige Wiederherstellung (Loesch-Tresor, Papierkorb, VSS, NTFS MFT Resident, LogFile/I30/USN, 200+ Signaturen-Carver, App-Artefakte und Thumbcache)
-- Direkte Unterstuetzung fuer Samsung SSD 990 PRO (`DisableDeleteNotify = 0`), NTFS, ReFS, FAT12/16/32, exFAT, ext2/3/4 und Disk-Images
+- Direkte Unterstützung für Samsung SSD 990 PRO (`DisableDeleteNotify = 0`), NTFS, ReFS, FAT12/16/32, exFAT, ext2/3/4 und Disk-Images
 - 9 Themen, 13 Akzente, 11 Schriftarten, 16 Sprachen inkl. RTL, Live-Vorschau, Hex/TRIM-Inspektor und STORM INSTALLER
 
 Starten Sie `Setup.exe` oder entpacken Sie `Portable.zip` und starten Sie `STORM RECOVERY.exe`.
@@ -259,7 +259,7 @@ Chay `Setup.exe` hoac giai nen `Portable.zip` va mo `STORM RECOVERY.exe`.
 <details>
 <summary>اردو</summary>
 
-<div>
+<div dir="rtl">
 
 **فعال NTFS TRIM کے ساتھ NVMe SSD سمیت حذف شدہ فائلوں اور فولڈرز کی بازیابی کے لیے تیز Rust پروگرام**
 
@@ -276,7 +276,7 @@ Chay `Setup.exe` hoac giai nen `Portable.zip` va mo `STORM RECOVERY.exe`.
 <details>
 <summary>العربية</summary>
 
-<div>
+<div dir="rtl">
 
 **برنامج سريع بلغة Rust لاستعادة الملفات والمجلدات المحذوفة بما في ذلك أقراص NVMe SSD مع تفعيل NTFS TRIM**
 
